@@ -166,5 +166,13 @@
     "premise": "Daughter said she'd be home by 10; Mummy messages at 12:50 about the location dot still at a cafe, then sends a missed call.",
     "art": "red-saree",
     "status": "posted"
+  },
+  {
+    "date": "2026-12-01-1300",
+    "title": "Cold that won't go",
+    "series": "mummy-advice",
+    "premise": "Daughter's cold isn't going; Mummy asks about the kadha she packed, which is unopened.",
+    "art": "pink-hug",
+    "status": "rendered"
   }
 ]
