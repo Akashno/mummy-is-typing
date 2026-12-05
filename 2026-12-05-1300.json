@@ -1,0 +1,66 @@
+{
+  "title": "Eaten already",
+  "premise": "Daughter says she ate; Mummy calls the PG aunty who says the tiffin came back full.",
+  "cast": "mummy",
+  "clock": "22:10",
+  "script": [
+    {
+      "who": "them",
+      "text": "Did you eat"
+    },
+    {
+      "who": "me",
+      "text": "yes mumma"
+    },
+    {
+      "who": "me",
+      "text": "rice dal"
+    },
+    {
+      "who": "them",
+      "text": "Hmm"
+    },
+    {
+      "who": "them",
+      "text": "Aunty says tiffin went back full",
+      "pause": 1.5
+    },
+    {
+      "who": "me",
+      "text": "she told you??"
+    },
+    {
+      "who": "them",
+      "text": "We talk every Sunday"
+    }
+  ],
+  "caption": "every sunday",
+  "cover": {
+    "headline": "I lied about *dinner",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "they talk every sunday",
+    "hashtags": [
+      "#mummyistyping",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy knew I skipped dinner"
+  },
+  "series": "mummy-wins",
+  "art": "feeding",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Post caption: \"they talk every sunday\" just restates Mummy's line, minor"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

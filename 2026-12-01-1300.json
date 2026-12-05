@@ -1,0 +1,71 @@
+{
+  "title": "Cold that won't go",
+  "premise": "Daughter's cold isn't going; Mummy asks about the kadha she packed, which is unopened.",
+  "cast": "mummy",
+  "clock": "22:30",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "them",
+      "text": "You sound blocked on call"
+    },
+    {
+      "who": "me",
+      "text": "cold since sunday"
+    },
+    {
+      "who": "me",
+      "text": "nothing works"
+    },
+    {
+      "who": "them",
+      "text": "Steam lena"
+    },
+    {
+      "who": "them",
+      "text": "Kadha packet I gave you"
+    },
+    {
+      "who": "me",
+      "text": "..."
+    },
+    {
+      "who": "them",
+      "pause": 1.4,
+      "text": "Ok."
+    }
+  ],
+  "caption": "the 'ok.' with the full stop",
+  "cover": {
+    "headline": "My cold, Mummy's *kadha",
+    "emoji": "💀"
+  },
+  "post": {
+    "caption": "the 'ok.' with the full stop",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy's cure for my cold"
+  },
+  "series": "mummy-advice",
+  "art": "pink-hug",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 3,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption points at the 'ok.' joke, mild explaining"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

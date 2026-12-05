@@ -1,0 +1,70 @@
+{
+  "title": "Kajal in the bag",
+  "premise": "Daughter sends then deletes a message asking Mummy not to touch her new serum; Mummy replies the bottle is on her shelf already, and asks where the other one is.",
+  "cast": "mummy",
+  "clock": "22:30",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "them",
+      "text": "Which serum is for night"
+    },
+    {
+      "who": "me",
+      "text": "the blue bottle"
+    },
+    {
+      "who": "me",
+      "kind": "deleted",
+      "text": "dont use it its expensive"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "Ok"
+    },
+    {
+      "who": "them",
+      "text": "Already used. Skin feels nice"
+    },
+    {
+      "who": "them",
+      "text": "Order one more 👍"
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "Mummy used my *serum",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "order one more 👍 i'm shaking",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy used my serum"
+  },
+  "series": "her-things",
+  "art": "sage-hug",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 7,
+    "funny": 7,
+    "tells": [
+      "Post caption \"order one more 👍 i'm shaking\" quotes the punchline and adds performed reaction",
+      "[sent then deleted: dont use it its expensive] is a slightly convenient device, though plausible",
+      "Mummy's \"Already used. Skin feels nice\" is a bit neat and clipped, but passes"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
