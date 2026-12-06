@@ -1,0 +1,72 @@
+{
+  "title": "The Myntra pickup",
+  "premise": "Mummy gave the Myntra return man the daughter's yellow haldi kurta because it wasn't her size, and tells her to reorder.",
+  "cast": "mummy",
+  "clock": "11:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "Myntra person came"
+    },
+    {
+      "who": "me",
+      "text": "for what"
+    },
+    {
+      "who": "them",
+      "text": "Pickup"
+    },
+    {
+      "who": "them",
+      "text": "Gave him the yellow kurta"
+    },
+    {
+      "who": "me",
+      "text": "MUMMA WHAT 😭"
+    },
+    {
+      "who": "me",
+      "text": "its for the haldi"
+    },
+    {
+      "who": "them",
+      "pause": 1.3,
+      "text": "It is small for you"
+    },
+    {
+      "who": "them",
+      "text": "Order again. Large"
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "Mummy returned my *kurta",
+    "emoji": "📦"
+  },
+  "post": {
+    "caption": "she did not even ask",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#myntra"
+    ],
+    "youtubeTitle": "Mummy returned my kurta on Myntra"
+  },
+  "series": "her-things",
+  "art": "yellow-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 8,
+    "tells": [
+      "Caption \"she did not even ask\" is fine but slightly restates the joke",
+      "\"It is small for you\" is a touch too sharp a burn, though mothers do say it"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
