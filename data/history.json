@@ -206,5 +206,13 @@
     "premise": "Mummy sends a voice note in the morning; the daughter asks her to type; she types about being online at 3am.",
     "art": "selfie",
     "status": "posted"
+  },
+  {
+    "date": "2026-12-07-1300",
+    "title": "Myntra parcel opened",
+    "series": "mummy-wins",
+    "premise": "Daughter asks Mummy not to open a parcel, deletes message; Mummy has already opened it and keeps it.",
+    "art": "green-hug",
+    "status": "rendered"
   }
 ]
