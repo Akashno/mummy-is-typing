@@ -1,0 +1,67 @@
+{
+  "title": "The black dupatta",
+  "premise": "Daughter asks where her black dupatta is; Mummy wore it to a wedding and says it's at the dry cleaner.",
+  "cast": "mummy",
+  "clock": "20:40",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "them",
+      "text": "Black dupatta is with the dry cleaner"
+    },
+    {
+      "who": "me",
+      "text": "what"
+    },
+    {
+      "who": "me",
+      "text": "why is my dupatta there"
+    },
+    {
+      "who": "them",
+      "text": "Wore it Saturday. Wedding"
+    },
+    {
+      "who": "me",
+      "text": "you didnt ask 😭"
+    },
+    {
+      "who": "them",
+      "text": "Pickup Thursday. You come home Friday"
+    }
+  ],
+  "caption": "thursday pickup",
+  "cover": {
+    "headline": "Mummy took my *dupatta",
+    "emoji": "🧥"
+  },
+  "post": {
+    "caption": "the friday detail is killing me",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy borrowed my dupatta again"
+  },
+  "series": "her-things",
+  "art": "parchment",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Post caption: \"the friday detail is killing me\" is mildly meta but acceptable",
+      "\"Wore it Saturday. Wedding\" is slightly neat but plausible clipped Mummy"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
