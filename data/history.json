@@ -214,5 +214,13 @@
     "premise": "Daughter asks Mummy not to open a parcel, deletes message; Mummy has already opened it and keeps it.",
     "art": "green-hug",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-08-1300",
+    "title": "Hot water bottle",
+    "series": "mummy-wins",
+    "premise": "Daughter texts she has a stomach ache; Mummy already knows the date and tells her where the hot water bottle is and to eat first.",
+    "art": "balcony",
+    "status": "rendered"
   }
 ]
