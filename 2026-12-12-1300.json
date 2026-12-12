@@ -1,0 +1,68 @@
+{
+  "title": "Charger in her hand",
+  "premise": "Daughter is at 3% and Mummy says she has the white charger in her bag at the market.",
+  "cast": "mummy",
+  "clock": "11:50",
+  "script": [
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "text": "Where is the white charger"
+    },
+    {
+      "who": "me",
+      "text": "in my room why"
+    },
+    {
+      "who": "them",
+      "text": "Not there"
+    },
+    {
+      "who": "me",
+      "text": "mumma i am at 3%"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "I am at the market"
+    },
+    {
+      "who": "them",
+      "text": "It is in my bag"
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "Mummy took my *charger",
+    "emoji": "🫠"
+  },
+  "post": {
+    "caption": "3% and she is at the market",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy took my charger"
+  },
+  "series": "her-things",
+  "art": "feeding",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 3,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption '3% and she is at the market' slightly restates, but it is minor"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

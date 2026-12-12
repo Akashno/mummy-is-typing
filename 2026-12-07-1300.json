@@ -1,0 +1,61 @@
+{
+  "title": "Myntra parcel opened",
+  "premise": "Daughter asks Mummy not to open a parcel, deletes message; Mummy has already opened it and keeps it.",
+  "cast": "mummy",
+  "clock": "15:30",
+  "script": [
+    {
+      "who": "them",
+      "text": "Parcel came. Myntra"
+    },
+    {
+      "who": "me",
+      "text": "dont open pls"
+    },
+    {
+      "who": "me",
+      "kind": "deleted",
+      "text": "its a jacket i didnt tell you"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "Already opened"
+    },
+    {
+      "who": "them",
+      "text": "Size is big. I will keep it"
+    }
+  ],
+  "caption": "she kept it",
+  "cover": {
+    "headline": "Mummy opened my *parcel",
+    "emoji": "📦"
+  },
+  "post": {
+    "caption": "she kept it too",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy opened my parcel"
+  },
+  "series": "mummy-wins",
+  "art": "green-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 6,
+    "tells": [
+      "Post caption \"she kept it too\" is slightly redundant",
+      "\"Size is big. I will keep it\" is a touch neat as a punchline"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

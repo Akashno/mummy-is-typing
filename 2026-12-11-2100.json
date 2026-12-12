@@ -1,0 +1,65 @@
+{
+  "title": "Good morning forward",
+  "premise": "Mummy forwards a no-phone-after-10pm tip and tells the daughter she was online at 1.",
+  "cast": "mummy",
+  "clock": "07:30",
+  "script": [
+    {
+      "who": "them",
+      "forwarded": true,
+      "text": "Phone after 10pm spoils eyes and sleep. Share with your children"
+    },
+    {
+      "who": "me",
+      "text": "ok mumma"
+    },
+    {
+      "who": "them",
+      "text": "Sent to you only"
+    },
+    {
+      "who": "them",
+      "text": "You were online 1:10"
+    },
+    {
+      "who": "me",
+      "text": "was reading"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "Ok 👍"
+    }
+  ],
+  "caption": "ok",
+  "cover": {
+    "headline": "Mummy sent me a *forward",
+    "emoji": "💀"
+  },
+  "post": {
+    "caption": "the 👍 at the end",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter"
+    ],
+    "youtubeTitle": "Mummy's good morning forward"
+  },
+  "series": "mummy-wins",
+  "art": "pink-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption \"the 👍 at the end\" slightly points at the joke, but is minimal",
+      "\"Sent to you only\" is a touch neat as a comeback, though plausible as a real mum line",
+      "Phone clock 07:30 with \"You were online 1:10\" is the true boring detail, fine"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

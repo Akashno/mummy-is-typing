@@ -1,0 +1,68 @@
+{
+  "title": "Ink on the white kurta",
+  "premise": "Daughter asks how to remove an ink stain from a white kurta; Mummy asks which kurta, it's hers, and still tells her to use toothpaste.",
+  "cast": "mummy",
+  "clock": "11:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "me",
+      "text": "mumma ink stain on white kurta help"
+    },
+    {
+      "who": "them",
+      "text": "Which kurta"
+    },
+    {
+      "who": "me",
+      "text": "the white one"
+    },
+    {
+      "who": "them",
+      "text": "Mine?",
+      "pause": 1.2
+    },
+    {
+      "who": "me",
+      "text": "...ya"
+    },
+    {
+      "who": "them",
+      "text": "Toothpaste. Not the gel one"
+    }
+  ],
+  "caption": "not the gel one",
+  "cover": {
+    "headline": "I stained Mummy's *kurta",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "not the gel one is so real",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "Ink on Mummy's white kurta"
+  },
+  "series": "mummy-advice",
+  "art": "red-saree",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 2,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "\"Mine?\" is a slightly neat reveal but very real",
+      "caption \"not the gel one is so real\" is fine, mild"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

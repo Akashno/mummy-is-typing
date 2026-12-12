@@ -1,0 +1,67 @@
+{
+  "title": "Hot water bottle",
+  "premise": "Daughter texts she has a stomach ache; Mummy already knows the date and tells her where the hot water bottle is and to eat first.",
+  "cast": "mummy",
+  "clock": "08:45",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "them",
+      "text": "Meftal is in the blue pouch"
+    },
+    {
+      "who": "me",
+      "text": "mumma i didnt even say anything"
+    },
+    {
+      "who": "them",
+      "text": "Today is 8th"
+    },
+    {
+      "who": "me",
+      "text": "ok fine 😭"
+    },
+    {
+      "who": "them",
+      "text": "Eat something first. Then tablet",
+      "pause": 1.3
+    },
+    {
+      "who": "them",
+      "text": "Bottle in 2nd drawer"
+    }
+  ],
+  "caption": "8th",
+  "cover": {
+    "headline": "Mummy knew before I *said",
+    "emoji": "🥺"
+  },
+  "post": {
+    "caption": "she keeps the date better than i do",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy knew before I said anything"
+  },
+  "series": "mummy-wins",
+  "art": "balcony",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 3,
+    "real": 8,
+    "funny": 8,
+    "tells": [
+      "Caption \"she keeps the date better than i do\" explains the joke"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

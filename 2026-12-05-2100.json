@@ -1,0 +1,70 @@
+{
+  "title": "Missed calls then hello",
+  "premise": "Mummy calls twice at 4pm, daughter replies at night; Mummy only wanted to say it's cold in Delhi and to wear the sweater.",
+  "cast": "mummy",
+  "clock": "16:05",
+  "script": [
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "time",
+      "text": "21:30"
+    },
+    {
+      "who": "me",
+      "text": "sorry mumma busy the whole day"
+    },
+    {
+      "who": "me",
+      "text": "what happened"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "Nothing"
+    },
+    {
+      "who": "them",
+      "text": "Wear the grey sweater. Its 9 degree there"
+    }
+  ],
+  "caption": "nothing",
+  "cover": {
+    "headline": "Mummy called twice for *nothing",
+    "emoji": "🥺"
+  },
+  "post": {
+    "caption": "nothing. it was never nothing",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy called twice for nothing"
+  },
+  "series": "soft-mummy",
+  "art": "hair-touch",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 7,
+    "funny": 6,
+    "tells": [
+      "Post caption: \"nothing. it was never nothing\" – slightly neat, restates the joke",
+      "\"Nothing\" then immediate sweater instruction is a tidy reveal, a bit too well-shaped"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

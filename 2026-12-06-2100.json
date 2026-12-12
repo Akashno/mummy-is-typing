@@ -1,0 +1,64 @@
+{
+  "title": "Voice note at 3am",
+  "premise": "Mummy sends a voice note in the morning; the daughter asks her to type; she types about being online at 3am.",
+  "cast": "mummy",
+  "clock": "08:10",
+  "script": [
+    {
+      "who": "them",
+      "kind": "voice",
+      "text": "1:12"
+    },
+    {
+      "who": "me",
+      "text": "mumma type pls"
+    },
+    {
+      "who": "me",
+      "text": "in bus"
+    },
+    {
+      "who": "them",
+      "pause": 1.4,
+      "text": "3:02 online"
+    },
+    {
+      "who": "me",
+      "text": "hmm"
+    },
+    {
+      "who": "them",
+      "text": "Sleep early. Eat."
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "Mummy saw I was *online",
+    "emoji": "💀"
+  },
+  "post": {
+    "caption": "3:02",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter"
+    ],
+    "youtubeTitle": "Mummy saw me online at 3am"
+  },
+  "series": "caught",
+  "art": "selfie",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 4,
+    "real": 7,
+    "funny": 7,
+    "tells": [
+      "\"3:02 online\" is a slightly neat callout, though plausible",
+      "Caption \"3:02\" is clean but not explaining"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
