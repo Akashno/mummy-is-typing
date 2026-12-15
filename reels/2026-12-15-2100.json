@@ -1,0 +1,61 @@
+{
+  "title": "Forward and sleep",
+  "premise": "Mummy forwards a drink-warm-water tip, then asks why the daughter's water bottle is still full in the photo she posted.",
+  "cast": "mummy",
+  "clock": "08:05",
+  "script": [
+    {
+      "who": "them",
+      "forwarded": true,
+      "text": "Drink 3 litre water daily. Share with your children"
+    },
+    {
+      "who": "them",
+      "text": "Beta your bottle in story is full"
+    },
+    {
+      "who": "me",
+      "text": "its a new bottle"
+    },
+    {
+      "who": "them",
+      "text": "Same level since Monday"
+    },
+    {
+      "who": "me",
+      "text": "ok drinking now"
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "Mummy zoomed into my *story",
+    "emoji": "💀"
+  },
+  "post": {
+    "caption": "since monday",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy noticed my water bottle"
+  },
+  "series": "mummy-wins",
+  "art": "selfie",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 7,
+    "funny": 6,
+    "tells": [
+      "\"Same level since Monday\" is a slightly neat, detective-style line, but plausible",
+      "\"Share with your children\" forward is a good true detail, though it's slightly set up for the contrast",
+      "Caption \"since monday\" just repeats the punchline"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
