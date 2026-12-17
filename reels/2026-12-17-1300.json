@@ -1,0 +1,68 @@
+{
+  "title": "The green dupatta",
+  "premise": "Mummy asks where the green dupatta is; daughter says it's hers; Mummy says she's at Sharma aunty's, then 'never mind found'.",
+  "cast": "mummy",
+  "clock": "17:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "them",
+      "text": "Green dupatta kahan hai"
+    },
+    {
+      "who": "me",
+      "text": "why"
+    },
+    {
+      "who": "me",
+      "text": "its mine"
+    },
+    {
+      "who": "them",
+      "text": "Sharma aunty ke yahan hoon"
+    },
+    {
+      "who": "me",
+      "text": "mumma are you wearing it"
+    },
+    {
+      "who": "them",
+      "pause": 1.4,
+      "text": "Never mind found"
+    }
+  ],
+  "caption": "found",
+  "cover": {
+    "headline": "Mummy asked for my *dupatta",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "never mind found",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy and my green dupatta"
+  },
+  "series": "her-things",
+  "art": "balcony",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 7,
+    "funny": 6,
+    "tells": [
+      "Post caption: \"never mind found\" – just repeats the last line",
+      "\"Never mind found\" – slightly neat as a button, but plausible"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
