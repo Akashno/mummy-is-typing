@@ -1,0 +1,78 @@
+{
+  "title": "Parcel at the door",
+  "premise": "Mummy calls twice, then says the Myntra parcel the daughter hid at home has already been returned.",
+  "cast": "mummy",
+  "clock": "11:20",
+  "script": [
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "text": "Hello"
+    },
+    {
+      "who": "time",
+      "text": "14:05"
+    },
+    {
+      "who": "me",
+      "text": "sorry was in meeting"
+    },
+    {
+      "who": "them",
+      "text": "Parcel came"
+    },
+    {
+      "who": "them",
+      "text": "Myntra. 2,499"
+    },
+    {
+      "who": "me",
+      "text": "mummy dont open"
+    },
+    {
+      "who": "them",
+      "pause": 1.4,
+      "text": "Sent it back"
+    }
+  ],
+  "caption": "the speed",
+  "cover": {
+    "headline": "Mummy saw my *parcel",
+    "emoji": "📦"
+  },
+  "post": {
+    "caption": "2,499 and she knew the amount",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy found my hidden parcel"
+  },
+  "series": "mummy-wins",
+  "art": "red-saree",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 7,
+    "funny": 7,
+    "tells": [
+      "Caption \"2,499 and she knew the amount\" slightly restates the joke, but it's mild",
+      "\"Myntra. 2,499\" is a neat clipped line, though believable as a mother reading the parcel slip"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
