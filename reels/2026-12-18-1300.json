@@ -1,0 +1,67 @@
+{
+  "title": "Soaked rajma-free: the gas",
+  "premise": "Daughter says she'll pay the PG rent next week; Mummy says she already paid it.",
+  "cast": "mummy",
+  "clock": "11:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "them",
+      "text": "Landlord called"
+    },
+    {
+      "who": "me",
+      "text": "i was going to pay friday"
+    },
+    {
+      "who": "me",
+      "text": "stipend aa jaye bas"
+    },
+    {
+      "who": "them",
+      "pause": 1.4,
+      "text": "Paid yesterday"
+    },
+    {
+      "who": "me",
+      "text": "mumma 😭"
+    },
+    {
+      "who": "them",
+      "text": "Eat something. You sound thin on phone"
+    }
+  ],
+  "caption": "paid",
+  "cover": {
+    "headline": "The landlord *called Mummy",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "the landlord has her number before mine",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom"
+    ],
+    "youtubeTitle": "Mummy and the landlord"
+  },
+  "series": "mummy-wins",
+  "art": "sage-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Post caption: \"the landlord has her number before mine\" - slightly neat and explains the joke, though mild",
+      "Mummy: \"Eat something. You sound thin on phone\" - a bit polished as the closing line, but it's a believable mother line"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
