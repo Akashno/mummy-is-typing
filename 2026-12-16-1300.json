@@ -1,0 +1,71 @@
+{
+  "title": "Rajma whistles",
+  "premise": "Daughter asks how many whistles for rajma; Mummy asks if she soaked it; she didn't, so it's tomorrow.",
+  "cast": "mummy",
+  "clock": "19:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "What are you making"
+    },
+    {
+      "who": "me",
+      "text": "rajma"
+    },
+    {
+      "who": "me",
+      "text": "how many whistles"
+    },
+    {
+      "who": "them",
+      "text": "Soaked?"
+    },
+    {
+      "who": "me",
+      "text": "no"
+    },
+    {
+      "who": "them",
+      "text": "Then tomorrow",
+      "pause": 1.4
+    },
+    {
+      "who": "me",
+      "text": "mummaaa im hungry 😭"
+    },
+    {
+      "who": "them",
+      "text": "Make maggi"
+    }
+  ],
+  "caption": "soak",
+  "cover": {
+    "headline": "I asked Mummy about *rajma",
+    "emoji": "😭"
+  },
+  "post": {
+    "caption": "never soaked once in my life",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#motherdaughter"
+    ],
+    "youtubeTitle": "Mummy answers a rajma question"
+  },
+  "series": "mummy-advice",
+  "art": "green-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 2,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption 'never soaked once in my life' is slightly written, but harmless"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "title": "Black kurta",
+  "premise": "Mummy sends a missed call, then asks which cupboard shelf the black kurta is on; daughter says it's hers; Mummy is already at the cousin's sangeet wearing it.",
+  "cast": "mummy",
+  "clock": "18:15",
+  "script": [
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "text": "Where is black kurta"
+    },
+    {
+      "who": "me",
+      "text": "which one"
+    },
+    {
+      "who": "me",
+      "text": "mine?"
+    },
+    {
+      "who": "them",
+      "text": "Sangeet is at 7"
+    },
+    {
+      "who": "me",
+      "text": "mummaaa its my new one"
+    },
+    {
+      "who": "them",
+      "text": "Found 👍",
+      "pause": 1.6
+    },
+    {
+      "who": "me",
+      "text": "you are wearing it arent you"
+    }
+  ],
+  "caption": "found",
+  "cover": {
+    "headline": "Mummy needed my *kurta",
+    "emoji": "🧥"
+  },
+  "post": {
+    "caption": "found 👍",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy borrowed my new kurta"
+  },
+  "series": "her-things",
+  "art": "pink-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 2,
+    "real": 8,
+    "funny": 8,
+    "tells": [
+      "\"you are wearing it arent you\" slightly explains the reveal, but it is natural and brief",
+      "Caption \"found 👍\" is clean and doesn't explain the joke"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

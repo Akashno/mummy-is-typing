@@ -1,0 +1,68 @@
+{
+  "title": "Location Sunday",
+  "premise": "Daughter says she's at the library; Mummy has the location, which is a mall, and just says bring curd.",
+  "cast": "mummy",
+  "clock": "15:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "Where are you"
+    },
+    {
+      "who": "me",
+      "text": "library mumma exam tmrw"
+    },
+    {
+      "who": "them",
+      "text": "Ok"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "Library has Zara?"
+    },
+    {
+      "who": "me",
+      "text": "mumma"
+    },
+    {
+      "who": "me",
+      "text": "just 10 min came for lunch"
+    },
+    {
+      "who": "them",
+      "text": "Ok. Buy curd on the way 👍"
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "I said I was at the *library",
+    "emoji": "📍"
+  },
+  "post": {
+    "caption": "buy curd on the way",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy checked my location"
+  },
+  "series": "caught",
+  "art": "hair-touch",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 7,
+    "funny": 7,
+    "tells": [
+      "\"Library has Zara?\" is a very compact, punchy line, but plausible if the mall was in the card or location alert",
+      "Caption \"buy curd on the way\" just repeats the last line, but it works as a punchline"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

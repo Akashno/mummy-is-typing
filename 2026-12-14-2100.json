@@ -1,0 +1,67 @@
+{
+  "title": "Balance screenshot",
+  "premise": "Mummy asks for a balance screenshot, daughter has 312 rupees; Mummy says Ok, then tells her to check her account.",
+  "cast": "mummy",
+  "clock": "18:30",
+  "script": [
+    {
+      "who": "them",
+      "text": "Balance kitna hai"
+    },
+    {
+      "who": "me",
+      "text": "why"
+    },
+    {
+      "who": "them",
+      "text": "Screenshot"
+    },
+    {
+      "who": "me",
+      "text": "mumma 😭 its 312"
+    },
+    {
+      "who": "them",
+      "text": "Ok"
+    },
+    {
+      "who": "them",
+      "pause": 2,
+      "text": "Check now"
+    },
+    {
+      "who": "them",
+      "text": "Eat properly"
+    }
+  ],
+  "caption": "the Ok before the check now",
+  "cover": {
+    "headline": "Mummy asked for my *balance",
+    "emoji": "😭"
+  },
+  "post": {
+    "caption": "the 'Ok' before 'check now'",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy asks for my bank balance"
+  },
+  "series": "soft-mummy",
+  "art": "yellow-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 3,
+    "real": 8,
+    "funny": 8,
+    "tells": [
+      "Caption points at the joke ('the Ok before check now'), but it is mild"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
