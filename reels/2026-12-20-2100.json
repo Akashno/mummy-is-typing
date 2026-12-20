@@ -1,0 +1,70 @@
+{
+  "title": "Network issue",
+  "premise": "Daughter skips two calls, claims network issue; Mummy says she was on Instagram at 7.",
+  "cast": "mummy",
+  "clock": "18:30",
+  "script": [
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "time",
+      "text": "19:50"
+    },
+    {
+      "who": "me",
+      "text": "sorry mumma network issue"
+    },
+    {
+      "who": "them",
+      "pause": 1.2,
+      "text": "You were on Instagram at 7"
+    },
+    {
+      "who": "me",
+      "text": "hmm"
+    },
+    {
+      "who": "them",
+      "text": "Call tomorrow 8am"
+    }
+  ],
+  "caption": "network",
+  "cover": {
+    "headline": "I said *network issue",
+    "emoji": "😭"
+  },
+  "post": {
+    "caption": "network issue lasted exactly one reel",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "Network issue excuse"
+  },
+  "series": "mummy-wins",
+  "art": "yellow-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption \"network issue lasted exactly one reel\" – slightly neat/punchy, a bit of a quip, but works as a page caption",
+      "\"Call tomorrow 8am\" – very clean, but plausible for a curt Mummy"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
