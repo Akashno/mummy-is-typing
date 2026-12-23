@@ -1,0 +1,73 @@
+{
+  "title": "Hidden from story",
+  "premise": "Daughter has hidden her story from Mummy, but Masi has been sending it to her.",
+  "cast": "mummy",
+  "clock": "11:32",
+  "script": [
+    {
+      "who": "them",
+      "text": "Nice top"
+    },
+    {
+      "who": "me",
+      "text": "which top"
+    },
+    {
+      "who": "them",
+      "text": "In your story. Goa one cafe"
+    },
+    {
+      "who": "me",
+      "kind": "deleted",
+      "text": "how can you see it"
+    },
+    {
+      "who": "them",
+      "text": "Masi sends me",
+      "pause": 1.4
+    },
+    {
+      "who": "them",
+      "text": "Daily"
+    },
+    {
+      "who": "me",
+      "text": "mummaaa 😭"
+    },
+    {
+      "who": "them",
+      "text": "Why I am not getting",
+      "pause": 0.8
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "I hid my *story from Mummy",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "masi was on duty the whole time",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "I hid my story from Mummy"
+  },
+  "series": "caught",
+  "art": "balcony",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 3,
+    "real": 8,
+    "funny": 8,
+    "tells": [
+      "Caption \"masi was on duty the whole time\" explains the joke a little"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
