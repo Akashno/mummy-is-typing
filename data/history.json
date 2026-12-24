@@ -390,5 +390,13 @@
     "premise": "Mummy asks for a photo as proof of the sweater; daughter sends an old one and Mummy asks why her hair is short again.",
     "art": "parchment",
     "status": "rendered"
+  },
+  {
+    "date": "2026-12-24-2100",
+    "title": "Yes or no",
+    "series": "mummy-wins",
+    "premise": "Daughter asks for 2000 rupees and gets a long voice note; asking for a yes or no only gets a longer one.",
+    "art": "sage-hug",
+    "status": "rendered"
   }
 ]

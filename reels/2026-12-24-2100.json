@@ -1,0 +1,75 @@
+{
+  "title": "Yes or no",
+  "premise": "Daughter asks for 2000 rupees and gets a long voice note; asking for a yes or no only gets a longer one.",
+  "cast": "mummy",
+  "clock": "22:05",
+  "script": [
+    {
+      "who": "them",
+      "text": "Hello"
+    },
+    {
+      "who": "me",
+      "text": "mumma can u send 2000"
+    },
+    {
+      "who": "me",
+      "text": "pls"
+    },
+    {
+      "who": "them",
+      "kind": "voice",
+      "text": "1:52",
+      "pause": 1
+    },
+    {
+      "who": "me",
+      "text": "is that a yes"
+    },
+    {
+      "who": "them",
+      "text": "Listen"
+    },
+    {
+      "who": "me",
+      "text": "just say yes or no 😭"
+    },
+    {
+      "who": "them",
+      "kind": "voice",
+      "text": "3:26",
+      "pause": 1.2
+    }
+  ],
+  "caption": "a simple question",
+  "cover": {
+    "headline": "I asked Mummy for *money",
+    "emoji": "🫠"
+  },
+  "post": {
+    "caption": "3 minutes 26 seconds and it could still be a no",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#voicenote",
+      "#relatable"
+    ],
+    "youtubeTitle": "Asking Mummy for money and getting a voice note"
+  },
+  "series": "mummy-wins",
+  "art": "sage-hug",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 4,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption \"3 minutes 26 seconds and it could still be a no\" spells out the joke, though it sounds like something a daughter would post"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
