@@ -1,0 +1,75 @@
+{
+  "title": "Sweater photo",
+  "premise": "Mummy asks for a photo as proof of the sweater; daughter sends an old one and Mummy asks why her hair is short again.",
+  "cast": "mummy",
+  "clock": "22:05",
+  "script": [
+    {
+      "who": "them",
+      "text": "Delhi is 6 degree"
+    },
+    {
+      "who": "them",
+      "text": "Wearing sweater ??"
+    },
+    {
+      "who": "me",
+      "text": "ya mumma"
+    },
+    {
+      "who": "them",
+      "text": "Send photo"
+    },
+    {
+      "who": "time",
+      "text": "22:14"
+    },
+    {
+      "who": "me",
+      "text": "sent"
+    },
+    {
+      "who": "me",
+      "text": "happy?"
+    },
+    {
+      "who": "them",
+      "text": "Your hair has become short again",
+      "pause": 2
+    },
+    {
+      "who": "them",
+      "text": "Wear it NOW"
+    }
+  ],
+  "caption": "old photo",
+  "cover": {
+    "headline": "Mummy wanted a *sweater photo",
+    "emoji": "🧥"
+  },
+  "post": {
+    "caption": "she zoomed in",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#delhiwinter"
+    ],
+    "youtubeTitle": "Mummy asked for a sweater photo"
+  },
+  "series": "mummy-wins",
+  "art": "parchment",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 3,
+    "real": 8,
+    "funny": 6,
+    "tells": [
+      "Post caption \"she zoomed in\" points at the joke, though lightly"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
