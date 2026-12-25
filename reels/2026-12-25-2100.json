@@ -1,0 +1,77 @@
+{
+  "title": "Sad song status",
+  "premise": "Daughter puts a sad song on her status and Mummy launches a full investigation.",
+  "cast": "mummy",
+  "clock": "22:15",
+  "script": [
+    {
+      "who": "them",
+      "text": "Beta"
+    },
+    {
+      "who": "them",
+      "text": "Why you put sad song"
+    },
+    {
+      "who": "me",
+      "text": "its just a song mumma"
+    },
+    {
+      "who": "them",
+      "text": "Who said what"
+    },
+    {
+      "who": "me",
+      "text": "nobody 😭"
+    },
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "text": "Pick up"
+    },
+    {
+      "who": "me",
+      "text": "im fine pls"
+    },
+    {
+      "who": "them",
+      "kind": "voice",
+      "text": "2:08",
+      "pause": 1
+    }
+  ],
+  "caption": "it was just a song",
+  "cover": {
+    "headline": "Mummy saw my *status",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "one song and it's a family matter",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Never put a sad song on your status"
+  },
+  "series": "caught",
+  "art": "pink-hug",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "\"one song and it's a family matter\": the caption sums up the joke"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
