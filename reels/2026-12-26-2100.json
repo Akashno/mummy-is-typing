@@ -1,0 +1,64 @@
+{
+  "title": "How much",
+  "premise": "The daughter starts buttering Mummy up and Mummy skips straight to asking how much.",
+  "cast": "mummy",
+  "clock": "11:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "Reached office?"
+    },
+    {
+      "who": "me",
+      "text": "ya"
+    },
+    {
+      "who": "me",
+      "text": "mummaaa"
+    },
+    {
+      "who": "me",
+      "text": "ur new dp is so nice"
+    },
+    {
+      "who": "me",
+      "text": "u look so young"
+    },
+    {
+      "who": "them",
+      "text": "How much",
+      "pause": 1.5
+    }
+  ],
+  "caption": "she knows",
+  "cover": {
+    "headline": "I only praised her new *DP",
+    "emoji": "🥺"
+  },
+  "post": {
+    "caption": "didn't even say thank you first",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "I complimented Mummy's new DP"
+  },
+  "series": "mummy-wins",
+  "art": "hair-touch",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "\"How much\" is a well-worn mum-joke beat (minor)",
+      "Caption \"didn't even say thank you first\" adds a second explanation of the joke (minor)"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
