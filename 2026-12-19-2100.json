@@ -1,0 +1,69 @@
+{
+  "title": "Swiggy on her phone",
+  "premise": "Mummy notes the daughter's Swiggy order shows on the family account while she claimed she cooked.",
+  "cast": "mummy",
+  "clock": "22:10",
+  "script": [
+    {
+      "who": "them",
+      "text": "Khana khaya?"
+    },
+    {
+      "who": "me",
+      "text": "haan maggi banayi"
+    },
+    {
+      "who": "them",
+      "text": "Ok"
+    },
+    {
+      "who": "them",
+      "text": "Swiggy sent me a notification"
+    },
+    {
+      "who": "them",
+      "text": "Rolls from Kathi Junction. Delivered 9:48"
+    },
+    {
+      "who": "me",
+      "text": "😭"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "Maggi is good also"
+    }
+  ],
+  "caption": "maggi is good also",
+  "cover": {
+    "headline": "I said I made *maggi",
+    "emoji": "😭"
+  },
+  "post": {
+    "caption": "the 'Ok' before the notification",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy got my Swiggy notification"
+  },
+  "series": "caught",
+  "art": "feeding",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 7,
+    "funny": 7,
+    "tells": [
+      "Mummy: \"Maggi is good also\" – slightly too neat a closing line, reads like a crafted kicker",
+      "Post caption: \"the 'Ok' before the notification\" – points at the joke instead of leaving it alone",
+      "Mummy knowing the exact delivery time and restaurant from her own Swiggy notification is a bit convenient (the Swiggy link needs to be plausible, e.g. shared account)"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

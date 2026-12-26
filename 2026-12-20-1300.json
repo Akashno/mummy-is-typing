@@ -1,0 +1,72 @@
+{
+  "title": "Reached?",
+  "premise": "Daughter back to PG after Diwali-break home; Mummy pretends she doesn't care about the train, but has packed extra food she announces.",
+  "cast": "mummy",
+  "clock": "23:10",
+  "script": [
+    {
+      "who": "them",
+      "text": "Train time?"
+    },
+    {
+      "who": "me",
+      "text": "reached station mumma"
+    },
+    {
+      "who": "them",
+      "text": "Ok"
+    },
+    {
+      "who": "them",
+      "text": "Open the bag side pocket"
+    },
+    {
+      "who": "me",
+      "text": "why"
+    },
+    {
+      "who": "them",
+      "text": "Just open"
+    },
+    {
+      "who": "me",
+      "text": "mummaaa why 2000 rupees"
+    },
+    {
+      "who": "them",
+      "pause": 1.5,
+      "text": "Dont tell Papa"
+    }
+  ],
+  "caption": "side pocket",
+  "cover": {
+    "headline": "Mummy said *open the bag",
+    "emoji": "😭"
+  },
+  "post": {
+    "caption": "the side pocket always",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy hides money in my bag"
+  },
+  "series": "soft-mummy",
+  "art": "hair-touch",
+  "contact": "Mummy",
+  "theme": "dark",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption \"the side pocket always\" is a slightly neat tag but harmless",
+      "\"Dont tell Papa\" is a very familiar beat, borderline cliché"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

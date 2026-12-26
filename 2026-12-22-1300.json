@@ -1,0 +1,78 @@
+{
+  "title": "Cooker ring",
+  "premise": "Daughter's pressure cooker hasn't whistled in 20 minutes and Mummy's one question reveals she never put the ring.",
+  "cast": "mummy",
+  "clock": "13:25",
+  "script": [
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "text": "What happened"
+    },
+    {
+      "who": "me",
+      "text": "cooker not whistling"
+    },
+    {
+      "who": "me",
+      "text": "its been 20 mins"
+    },
+    {
+      "who": "them",
+      "text": "Ring lagaya?"
+    },
+    {
+      "who": "me",
+      "text": "what ring",
+      "pause": 1.5
+    },
+    {
+      "who": "them",
+      "text": "Gas band karo",
+      "pause": 1
+    },
+    {
+      "who": "them",
+      "text": "NOW"
+    },
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    }
+  ],
+  "caption": "",
+  "cover": {
+    "headline": "My *cooker was too quiet",
+    "emoji": "😳"
+  },
+  "post": {
+    "caption": "the way she went from calm to NOW",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#cooking"
+    ],
+    "youtubeTitle": "When the pressure cooker doesn't whistle"
+  },
+  "series": "mummy-advice",
+  "art": "selfie",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 8,
+    "tells": [
+      "Minor: caption 'the way she went from calm to NOW' points straight at the punchline"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

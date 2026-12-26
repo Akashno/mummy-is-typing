@@ -1,0 +1,72 @@
+{
+  "title": "The white top",
+  "premise": "Mummy asks about a white top the daughter 'doesn't wear', and has already given it to cousin Neha.",
+  "cast": "mummy",
+  "clock": "16:15",
+  "script": [
+    {
+      "who": "them",
+      "text": "That white top you dont wear"
+    },
+    {
+      "who": "me",
+      "text": "which one"
+    },
+    {
+      "who": "me",
+      "text": "i wear all of them"
+    },
+    {
+      "who": "them",
+      "text": "with the small buttons"
+    },
+    {
+      "who": "me",
+      "text": "thats my fav??"
+    },
+    {
+      "who": "them",
+      "text": "I gave to Neha",
+      "pause": 1.5
+    },
+    {
+      "who": "me",
+      "text": "MUMMY 😭"
+    },
+    {
+      "who": "them",
+      "text": "She is looking very nice 👍"
+    }
+  ],
+  "caption": "she doesn't even wear it",
+  "cover": {
+    "headline": "The *top I 'don't wear'",
+    "emoji": "😭"
+  },
+  "post": {
+    "caption": "it was never a question",
+    "hashtags": [
+      "#mummyistyping",
+      "#indianmom",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy asked about a top I 'don't wear'"
+  },
+  "series": "her-things",
+  "art": "green-hug",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "Caption \"it was never a question\" explains the joke (minor)"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

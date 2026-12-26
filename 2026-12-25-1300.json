@@ -1,0 +1,69 @@
+{
+  "title": "Nail cutter",
+  "premise": "Mummy asks her daughter in Pune where she kept the nail cutter months ago, and tells her to think.",
+  "cast": "mummy",
+  "clock": "11:25",
+  "caption": "",
+  "script": [
+    {
+      "who": "them",
+      "text": "Where is nail cutter"
+    },
+    {
+      "who": "me",
+      "text": "mumma im in pune"
+    },
+    {
+      "who": "them",
+      "text": "Yes"
+    },
+    {
+      "who": "them",
+      "text": "Where you kept it"
+    },
+    {
+      "who": "me",
+      "text": "i came in june"
+    },
+    {
+      "who": "them",
+      "kind": "missed-call",
+      "text": ""
+    },
+    {
+      "who": "them",
+      "text": "Think and tell",
+      "pause": 1
+    }
+  ],
+  "cover": {
+    "headline": "Mummy lost the nail *cutter",
+    "emoji": "💀"
+  },
+  "post": {
+    "caption": "june. she is asking about june",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#indianmom",
+      "#relatable"
+    ],
+    "youtubeTitle": "Mummy can't find the nail cutter"
+  },
+  "series": "her-things",
+  "art": "red-saree",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 1,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "\"i came in june\" is slightly neat as a setup",
+      "Caption \"june. she is asking about june\" explains the joke"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}

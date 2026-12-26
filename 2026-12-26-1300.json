@@ -1,0 +1,72 @@
+{
+  "title": "31st plans",
+  "premise": "Daughter says she can't come home for the 31st, Mummy says no problem, they have plans too, and at night asks which date she can come.",
+  "cast": "mummy",
+  "clock": "18:20",
+  "script": [
+    {
+      "who": "them",
+      "text": "31st you are coming or no"
+    },
+    {
+      "who": "me",
+      "text": "cant mumma"
+    },
+    {
+      "who": "me",
+      "text": "office is open 😭"
+    },
+    {
+      "who": "them",
+      "text": "Ok no problem"
+    },
+    {
+      "who": "them",
+      "text": "We also have plans"
+    },
+    {
+      "who": "time",
+      "text": "23:48"
+    },
+    {
+      "who": "them",
+      "text": "Then which date",
+      "pause": 1.2
+    },
+    {
+      "who": "them",
+      "text": "Gajar halwa will not stay so long"
+    }
+  ],
+  "caption": "then which date",
+  "cover": {
+    "headline": "I cancelled coming *home",
+    "emoji": "🥺"
+  },
+  "post": {
+    "caption": "the plans lasted till 11:48",
+    "hashtags": [
+      "#mummyistyping",
+      "#desimom",
+      "#motherdaughter",
+      "#relatable"
+    ],
+    "youtubeTitle": "I told Mummy I can't come home for the 31st"
+  },
+  "series": "soft-mummy",
+  "art": "feeding",
+  "contact": "Mummy",
+  "theme": "light",
+  "showCaption": false,
+  "judge": {
+    "n": 0,
+    "real": 8,
+    "funny": 7,
+    "tells": [
+      "\"We also have plans\" followed by the 23:48 climbdown is a slightly neat setup and payoff",
+      "Caption \"the plans lasted till 11:48\" explains the joke"
+    ],
+    "verdict": "pass",
+    "fix": ""
+  }
+}
